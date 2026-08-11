@@ -1,0 +1,7 @@
+image,y,x,gt,pop_I,pop_%_I,pop_II,pop_%_II,pop_III,pop_%_III,pop_IV,pop_%_IV
+tec_he,UEA1,MHCII,HE,mTec high,48.9,mTec low,41.9,,,,
+tec_ko,UEA1,MHCII,KO,mTec high,49.7,mTec low,44.9,,,,
+treg_he,Foxp3,CD25,HE,Treg,5.5,,,,,,
+treg_ko,Foxp3,CD25,KO,Treg,2.1,,,,,,
+t_cell_he,CD4,CD8,HE,CD4,8.8,DP,75.6,CD8,4.1,DN,4.7
+t_cell_ko,CD4,CD8,KO,CD4,7.9,DP,71.3,CD8,3.8,DN,4.1

@@ -1,0 +1,10 @@
+Irinotecan pathway%WikiPathways_20251210%WP124%Rattus norvegicus	Abcc1	Abcg2	Abcc2	Ces2c	Ces1f	Ces1d	Ces1e	Bche
+Glucuronidation%WikiPathways_20251210%WP1276%Rattus norvegicus	Ugp2	Pgm5	Pgm2	Hk1	Ugdh	Pgm1	Ugt2b1	Ugt2a3	Ugt2b35	Ugt2b1	Ugt2b34	Ugt2a1	Ugt2b7
+Non homologous end joining%WikiPathways_20251210%WP1277%Rattus norvegicus	Prkdc	Xrcc6	Xrcc4	Rad50
+EBV LMP1 signaling%WikiPathways_20251210%WP1278%Rattus norvegicus	Nfkb2	Mapk8	Rela	Pdlim7	Tradd	Ifnb1	Ikbkb	Traf6	Chuk	Map3k7	Nfkb1	Ccl5	Map3k14	Chuk	Mapk1
+Estrogen signaling%WikiPathways_20251210%WP1279%Rattus norvegicus	Hdac2	Mapk9	Ercc2	Taf7	Taf13	Sin3a	Mapk1	Mnat1	Ccnd1	Gtf2b	Polr2i	Hdac3	Ercc3	Esr1	Ep300	Ikbkb	Polr2h	Polr2b	Prkaca	Polr2c	Taf12	Cdk7	Jun	Brca1	Akt1	Gtf2e1	Taf9	Gtf2h4	Gtf2h1	Gnb1	Gtf2e2	Src	Hras	Gtf2f2	Polr2j	Sos1	Braf	Map2k1	Mapk14	Nfkb1	Elk1	Shc2	Hdac1	Taf6	Tbp	Crebbp	Gper1	Fos	Polr2f	Grb2	Ilk	Gtf2h2	Taf5	Gngt1	Polr2g	Hdac5	Gtf2h3	Polr2a	Ccnh	Chuk
+Transcriptional activation by Nfe2l2 in response to phytochemicals%WikiPathways_20251210%WP1280%Rattus norvegicus	Prkca	Mapk8	Aimp2	Cebpb	Nfe2l2	Hmox1	Maf	Ephb2	Nqo1	Gclm
+Hypothetical network for drug addiction%WikiPathways_20251210%WP1281%Rattus norvegicus	Camk4	Ppa1	Grin2c	Adcy1	Drd4	Gria1	Terf2ip	Krit1	Grin2d	Adcy8	Prkce	Grm5	Grm1	Acta1	Mapk3	Mapk1	Nisch	Grin2b	Drd1	Gria2	Map2k1	Grin2a	Camk2b	Grin1	Prkaca
+Methylation%WikiPathways_20251210%WP1282%Rattus norvegicus	Mat1a	Mat2a	Pnmt	Hnmt	Inmt	Comt
+Oxidative phosphorylation%WikiPathways_20251210%WP1283%Rattus norvegicus	Atp5mc3	Coxfa4	Ndufs5	Atp5mc1	Ndufb7	Ndufb2	Adck2	mt-Atp6	Ndufs6	Ndufc1	Ndufv3	Ndufb8	Ndufa8	Ndufab1	Ndufa5	Ndufb6	Ndufa10l1	Ndufa9	Atp5po	Atp5pb	Ndufc2	mt-Atp6	mt-Co3	Ndufs4	mt-Nd4l	Ndufb10	LOC102553861	Gzmb	Gzmc	LOC100361261	Ndufs3	mt-Nd5	mt-Nd3	Ndufa2	Ndufs2	Ndufs8	Ndufb5	Atp5me	mt-Nd1	Atp5pf	Atp5mf	mt-Nd6	Atp5f1a	Ndufv1	mt-Nd4	mt-Nd2
+EPO receptor signaling%WikiPathways_20251210%WP1284%Rattus norvegicus	Jak2	Src	Pik3cg	Grb2	Epo	Shc1	Pdk1	Mapk3	Map2k1	Map2k2	Akt1	Mapk1	Socs1	Stat5b	Stat5a	Stat3	Ptprc	Ptpru	Raf1	Sos1	Irs2	Rasa1

@@ -1,0 +1,21 @@
+name: immuno
+channels:
+  - conda-forge
+channel_priority: strict
+dependencies:
+  - python=3.11
+  - numpy
+  - polars
+  - matplotlib
+  - pillow
+  - pyarrow            # parquet/feather IO
+  - cairo
+  - cairocffi
+  - cairosvg
+  - pycairo
+  - ipykernel          # Jupyter kernels in PyCharm
+  - scipy
+  - imageio
+  - lxml
+  - statsmodels
+  - tifffile
