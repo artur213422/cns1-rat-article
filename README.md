@@ -1,8 +1,7 @@
-# Aire enhancer deficiency drives progressive IFN-mediated skin disease despite anti-IFN autoantibodies
-
+# Loss of an Aire enhancer in rats drives progressive interferon-mediated skin disease despite anti-interferon autoantibodies
 This repository contains the analysis code used to process data and generate figure panels for the manuscript:
 
-**Aire enhancer deficiency drives progressive IFN-mediated skin disease despite anti-IFN autoantibodies**
+**Loss of an Aire enhancer in rats drives progressive interferon-mediated skin disease despite anti-interferon autoantibodies**
 
 The analyses were performed in Jupyter notebooks using Python, primarily with Polars for data processing and Matplotlib for figure generation. 
 Figure panels were exported mainly as SVG files to allow vector-based post-processing.
